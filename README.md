@@ -1,12 +1,64 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Employee Management System
 
-Currently, two official plugins are available:
+This project is a React.js-based **Task Management System** developed as part of a **MERN Stack course**, focusing primarily on the frontend. It simulates a real-world task assignment platform with **role-based access**, allowing employees and managers to manage tasks effectively.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔧 Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend**: React.js, CSS
+- **Backend**: Node.js, Express.js *(coming soon)*
+- **Database**: MongoDB *(coming soon)*
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🔐 **Login/Signup Authentication**
+- 🧑‍💼 **Role-Based Access**
+  - Managers can assign tasks
+  - Employees can view their tasks
+- 📋 **Task List View**
+- ✅ **Mark Tasks as Completed**
+- 🔄 **Real-time Task Updates** *(future feature)*
+
+## 📁 Folder Structure (Frontend)
+
+```
+/client
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.js
+│   └── index.js
+│
+└── package.json
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js installed
+- Git installed
+
+### Installation (Frontend)
+
+```bash
+git clone https://github.com/adityababu0004/Employee-Management-System.git
+cd Employee-Management-System
+npm install
+npm start
+```
+
+
+
+## 🙌 Author
+
+- **Aditya Raj**
+- GitHub: [@adityababu0004](https://github.com/adityababu0004)
+
+## 📝 License
+
+This project is licensed under the MIT License.
